@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "anthropic.com",
+        "chatgpt.com",
+        "claude.ai",
+        "facebook.com",
+        "github.com",
+        "githubusercontent.com",
+        "gmail.com",
+        "google.com",
+        "googleapis.com",
+        "gstatic.com",
+        "instagram.com",
+        "openai.com",
+        "telegram.org",
+        "twitter.com",
+        "whatsapp.com",
+        "wikipedia.org",
+        "x.com",
+        "youtube.com",
+        "ytimg.com"
+      ]
+    }
+  ]
+}

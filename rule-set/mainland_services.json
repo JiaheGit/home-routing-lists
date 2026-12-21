@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "126.com",
+        "163.com",
+        "alipay.com",
+        "b23.tv",
+        "baidu.com",
+        "bdstatic.com",
+        "bilibili.com",
+        "douyin.com",
+        "iqiyi.com",
+        "jd.com",
+        "qq.com",
+        "taobao.com",
+        "tmall.com",
+        "wechat.com",
+        "weibo.com",
+        "xiaohongshu.com",
+        "youku.com",
+        "zhihu.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cdninstagram.com",
+        "discord.com",
+        "discord.gg",
+        "discordapp.com",
+        "dropbox.com",
+        "facebook.com",
+        "fbcdn.net",
+        "ggpht.com",
+        "github.com",
+        "githubassets.com",
+        "githubusercontent.com",
+        "gmail.com",
+        "google.com",
+        "googleapis.com",
+        "googleusercontent.com",
+        "googlevideo.com",
+        "gstatic.com",
+        "instagram.com",
+        "medium.com",
+        "reddit.com",
+        "redditmedia.com",
+        "redditstatic.com",
+        "t.co",
+        "t.me",
+        "telegram.org",
+        "threads.net",
+        "twimg.com",
+        "twitter.com",
+        "vimeo.com",
+        "whatsapp.com",
+        "whatsapp.net",
+        "wikimedia.org",
+        "wikipedia.org",
+        "x.com",
+        "youtu.be",
+        "youtube.com",
+        "ytimg.com"
+      ]
+    }
+  ]
+}

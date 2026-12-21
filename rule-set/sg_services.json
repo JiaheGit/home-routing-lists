@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ezlink.com.sg",
+        "lta.gov.sg",
+        "simplygo.com.sg",
+        "transitlink.com.sg"
+      ]
+    }
+  ]
+}
