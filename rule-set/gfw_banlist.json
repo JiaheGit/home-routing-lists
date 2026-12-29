@@ -2347,6 +2347,7 @@
         "huaglad.com",
         "huanghuagang.org",
         "huangyiyu.com",
+        "huaren.live",
         "huaren.us",
         "huaren4us.com",
         "huashangnews.com",
@@ -2608,6 +2609,7 @@
         "jcpenney.com",
         "jdwsy.com",
         "jeanyim.com",
+        "jegotrip.com.cn",
         "jetos.com",
         "jex.com",
         "jfqu36.club",
@@ -2641,6 +2643,7 @@
         "jmscult.com",
         "joachims.org",
         "jobso.tv",
+        "joinaschoolinfrance.com",
         "joinmastodon.org",
         "journalchretien.net",
         "journalofdemocracy.org",
@@ -3644,7 +3647,6 @@
         "pk.com",
         "pki.goog",
         "placemix.com",
-        "playa.huaren.live",
         "playboy.com",
         "playboyplus.com",
         "player.fm",
@@ -4161,6 +4163,7 @@
         "smh.com.au",
         "smhric.org",
         "smith.edu",
+        "sms-activate.io",
         "smyxy.org",
         "snapchat.com",
         "snaptu.com",
@@ -5584,6 +5587,28 @@
         "zzcartoon.com",
         "zzcloud.me",
         "zzux.com"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "64memo",
+        "ahr0chm6ly95zwnslm5lda",
+        "amazonaws",
+        "azure",
+        "blogspot",
+        "freenet",
+        "huaren",
+        "microsoft",
+        "notion",
+        "oaiuser",
+        "openstreetmap",
+        "phobos",
+        "prisoner-state-secret-journal-premier",
+        "remembering_tiananmen_20_years",
+        "shopee",
+        "ultrareach",
+        "ultrasurf",
+        "z-library"
       ]
     }
   ]
